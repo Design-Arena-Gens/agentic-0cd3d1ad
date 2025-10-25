@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0b1620;
+  --foreground: #0f172a;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  color: #0b1220;
+  background: white;
+}
+
+.container-lg {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-md bg-primary-600 hover:bg-primary-700 text-white px-5 py-3 font-semibold shadow-soft transition-colors;
+}
+
+.card {
+  @apply bg-white/80 backdrop-blur-sm border border-slate-200 rounded-2xl shadow-sm;
+}
